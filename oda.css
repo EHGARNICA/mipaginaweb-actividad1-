@@ -1,0 +1,42 @@
+body {
+  background-color: khaki;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  color: #0f0e0e;
+}
+
+h4 {
+  color: darkgreen;
+}
+
+.perfil {
+  width: 200px;
+  border-radius: 20%;
+}
+
+#mostrar-contacto {
+  display: none;
+}
+
+/*ocultar*/
+.contacto {
+  display: none;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+#mostrar-contacto:checked + .boton + .contacto {
+  display: block;
+}
+
+.boton {
+  padding: 10px 20px;
+  background-color: darkgreen;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 15px;
+}
